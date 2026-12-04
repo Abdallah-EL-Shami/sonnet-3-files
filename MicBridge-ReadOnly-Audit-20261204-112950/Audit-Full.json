@@ -1,0 +1,1678 @@
+﻿{
+    "IsReadOnly":  true,
+    "Outcome":  "ReviewRequired",
+    "CleanupAllowed":  false,
+    "OwnershipProven":  false,
+    "OwnershipEvidenceStatus":  "NotEstablished",
+    "OriginalWindowsBaselineProven":  false,
+    "BaselineAssessment":  "IgnoredLegacyEvidence",
+    "Findings":  [
+                     {
+                         "Kind":  "Registration",
+                         "Name":  "COM CLSID",
+                         "Classification":  "MicBridgeCandidate",
+                         "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{A3F6C1D2-7B84-4E19-9C55-2D8E1F0B6A47}",
+                         "ServerPath":  "C:\\Program Files\\MicBridgeAPO\\MicBridgeAPO.dll",
+                         "Sha256":  "DB1979D8A99B56BA3EF26CE6BCAFAECD60C82C12758456827FA77D93A00B9FB2"
+                     },
+                     {
+                         "Kind":  "Registration",
+                         "Name":  "AudioEngine APO",
+                         "Classification":  "MicBridgeCandidate",
+                         "Path":  "HKLM:\\SOFTWARE\\Classes\\AudioEngine\\AudioProcessingObjects\\{A3F6C1D2-7B84-4E19-9C55-2D8E1F0B6A47}",
+                         "ServerPath":  null,
+                         "Sha256":  null
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Inspect-ApoEndpoint.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\Inspect-ApoEndpoint.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "CD5DDD7D3F96610F5FA561E231162AED3BB490DCCAD2F54E122CBC8A0B384A10"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-manifest.json",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\install-manifest.json",
+                         "ServerPath":  null,
+                         "Sha256":  "C2DA485CCDC0A928259E9ACE9AD8B99982303831615ECA9F52AE21512E45E8D3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-manifest.p7s",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\install-manifest.p7s",
+                         "ServerPath":  null,
+                         "Sha256":  "02C1519CDEA16FB8C6CB67C8623177578B8EC3D6A8F65DAF2A23FA5C65491BA4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "INSTALL-TRUST-AR.md",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\INSTALL-TRUST-AR.md",
+                         "ServerPath":  null,
+                         "Sha256":  "71BD9DB4369E85C78D79A88C81FAD9DC8AB6CB4EF24A2C7FD9468CEC638EC4E1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install.bat",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\install.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "7F3ED29701731F7E02D56B93EFA56B458A93521D47E34965E313A9FBD44B812A"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\install.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "878AB0AADFCE6E34D555DA5814D1EDD86CE8B9D34739121B4D214E237F8DA8E1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.ini",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\MicBridge.ini",
+                         "ServerPath":  null,
+                         "Sha256":  "2868F4CD6AD6D9994D69DB86F9E9F3CD4AE92384A628509BB00844B75DD5282A"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-Release.cer",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\MicBridgeAPO-Release.cer",
+                         "ServerPath":  null,
+                         "Sha256":  "CF4104CA62A9A1384DE546B41B82E5C336462764AEA30488815922105EF7D369"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO.dll",
+                         "Classification":  "MicBridgeBinaryCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\MicBridgeAPO.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "DB1979D8A99B56BA3EF26CE6BCAFAECD60C82C12758456827FA77D93A00B9FB2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeDeviceManager.bat",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\MicBridgeDeviceManager.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "714F08BFD5A98EAD1D5C4AB8B84B60D9586EC7A238C2D54FC5D7A580CBA79AC3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeDeviceManager.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\MicBridgeDeviceManager.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "F266976C619A40C4D9F4F05B9F62FE2122315D6315155E6E5FC425CD93207E40"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "55D660354B4316EF8884741237860674960B78E4A4D3ADE62EB2D9EE9A9D7E3D"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "README.md",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\README.md",
+                         "ServerPath":  null,
+                         "Sha256":  "CD78A260E7A36D8E75D691C1873A353F1ED9DF8FB7872A35BC9D13C1081E1C89"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "setup-ui.bat",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\setup-ui.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "2FBE50E0BC016209AA1BDAEF655C66DEFAD61562290BEB12E98642F773CEDA06"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Test-ApoRuntime.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\Test-ApoRuntime.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "3F05DFE35588EBAF7D2F1C655242F203AA5147FC2979EB9FBC6FBDD5C9815EA3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "00BE1EC91295C09135DE9A9995E95A34AF8B4042526D2F13527DF297EDF47C73"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Inspect-MBLegacyInstallation.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\Inspect-MBLegacyInstallation.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "62F345F532AF9F488B101A23AD5A271BFADAA03BAF799F349F6DCF3AB2909BE3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.ComRegistrationRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.ComRegistrationRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "9923AA2AC08DD28EB0E09665B743B193481884C5A7D7BDFAC5F8A9D35894039C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.EndpointRegistryRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.EndpointRegistryRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "8DD2BBCAC1416F516857EB3BAC29E5884072A0C49DC66790889B82D046DF51CE"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.FullInstallRollbackExecutor.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.FullInstallRollbackExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "344954D67C213D9785224577F07E8D017DD6B1A172EA53DEF8C17E3752E14109"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallerFileLifecycle.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallerFileLifecycle.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "BEA0C3E1C835678D5BECBF6E2355D0E05F310BD2D6168F87150679EE42DA183C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallFileExecutor.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallFileExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "F77A635ABFEC09ED9D42318F6D5C27AE912C1EFA0FA5D1F0A41E4017384EB5F1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallFileRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallFileRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "2DD556E0351A376CF83EF6DE7F565BE16B7A1C1C261ADE7ED8358C05F70C80C7"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallMetadataRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallMetadataRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "1F109AEF202D95DCF3EA6C3E55AF0B191FF106914B42001F207BF264E8476550"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallPackageFileLease.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallPackageFileLease.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "8AC699D17787B71EF2D366DE38426F9E7C0FA641618913A1D872952DBC969F73"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallProvenanceManifest.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallProvenanceManifest.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "A061E9B9E221F94D7B0FDCFFA3486EB7E81301F535B6AEA103B57703A37FF7CA"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallRollbackActions.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallRollbackActions.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "87F00F7F7157B7E6F95C2CEBB0313E136F562CEBB2E50BBA42B223B6E64D17F3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallRollbackValidation.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallRollbackValidation.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "1C6A7FA97E80CF7D0C5AFC97B4B5698C6EADAA07ECB36B92F5F440EDEC116EC6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallTransactionReceipt.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.InstallTransactionReceipt.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "03085F09CC46F357ACE679B7BBF42215820D1139FD46DF2B79ACD060FC8727A5"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.LegacyInstallAudit.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.LegacyInstallAudit.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "07B0799F363FFD377D591E43F2F298930144618C18AF3126CE1E27584F94BA26"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.MetadataExecutor.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.MetadataExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "E3416DB3E4660258496B1C379B4C8B224FC73C2B9B1A91C7E2CE2DAEBB1B991C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.RecoveryJournal.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.RecoveryJournal.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "982B814A735348B08B52C84D03A944D818EF77E2B23557D6CCFDF4F7E32A8426"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.RegistryAclRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\tools\\MicBridge.RegistryAclRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "5138B1AC51669F55C3D11A2F82D63439FCC6909808D743608BFE15142586E34B"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Inspect-ApoEndpoint.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\Inspect-ApoEndpoint.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "CD5DDD7D3F96610F5FA561E231162AED3BB490DCCAD2F54E122CBC8A0B384A10"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-manifest.json",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\install-manifest.json",
+                         "ServerPath":  null,
+                         "Sha256":  "A94BC96A9226816C65BC294E6C8427A10288015A6F49B26549D729D9920DB714"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-manifest.p7s",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\install-manifest.p7s",
+                         "ServerPath":  null,
+                         "Sha256":  "46EBA01899C9B4CAF5EF309E8D6F3DC6C2F7A0B3607905FB5DA1EC4150D090DE"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "INSTALL-TRUST-AR.md",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\INSTALL-TRUST-AR.md",
+                         "ServerPath":  null,
+                         "Sha256":  "71BD9DB4369E85C78D79A88C81FAD9DC8AB6CB4EF24A2C7FD9468CEC638EC4E1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install.bat",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\install.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "7F3ED29701731F7E02D56B93EFA56B458A93521D47E34965E313A9FBD44B812A"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\install.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "A4A8F84F3B01F6673188E91573BC4B5DA4D677BF0292A67B55C9D6537FEF5581"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.ini",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\MicBridge.ini",
+                         "ServerPath":  null,
+                         "Sha256":  "2868F4CD6AD6D9994D69DB86F9E9F3CD4AE92384A628509BB00844B75DD5282A"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-Release.cer",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\MicBridgeAPO-Release.cer",
+                         "ServerPath":  null,
+                         "Sha256":  "CF4104CA62A9A1384DE546B41B82E5C336462764AEA30488815922105EF7D369"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO.dll",
+                         "Classification":  "MicBridgeBinaryCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\MicBridgeAPO.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "C4F3AD60E9A8982B58F0578E34E1D0AAB87AF1DD418F30E51B18E4D0BBBFA0FD"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeDeviceManager.bat",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\MicBridgeDeviceManager.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "714F08BFD5A98EAD1D5C4AB8B84B60D9586EC7A238C2D54FC5D7A580CBA79AC3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeDeviceManager.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\MicBridgeDeviceManager.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "F266976C619A40C4D9F4F05B9F62FE2122315D6315155E6E5FC425CD93207E40"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "8034ADAE11ADEB023631610E1F26362B6249802007707B11DB3F473A2C5B3A62"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "README.md",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\README.md",
+                         "ServerPath":  null,
+                         "Sha256":  "CD78A260E7A36D8E75D691C1873A353F1ED9DF8FB7872A35BC9D13C1081E1C89"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "setup-ui.bat",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\setup-ui.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "2FBE50E0BC016209AA1BDAEF655C66DEFAD61562290BEB12E98642F773CEDA06"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Test-ApoRuntime.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\Test-ApoRuntime.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "3F05DFE35588EBAF7D2F1C655242F203AA5147FC2979EB9FBC6FBDD5C9815EA3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "00BE1EC91295C09135DE9A9995E95A34AF8B4042526D2F13527DF297EDF47C73"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Inspect-MBLegacyInstallation.ps1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\Inspect-MBLegacyInstallation.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "62F345F532AF9F488B101A23AD5A271BFADAA03BAF799F349F6DCF3AB2909BE3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.ComRegistrationRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.ComRegistrationRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "9923AA2AC08DD28EB0E09665B743B193481884C5A7D7BDFAC5F8A9D35894039C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.EndpointRegistryRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.EndpointRegistryRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "8DD2BBCAC1416F516857EB3BAC29E5884072A0C49DC66790889B82D046DF51CE"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.FullInstallRollbackExecutor.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.FullInstallRollbackExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "344954D67C213D9785224577F07E8D017DD6B1A172EA53DEF8C17E3752E14109"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallerFileLifecycle.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallerFileLifecycle.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "BEA0C3E1C835678D5BECBF6E2355D0E05F310BD2D6168F87150679EE42DA183C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallFileExecutor.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallFileExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "F77A635ABFEC09ED9D42318F6D5C27AE912C1EFA0FA5D1F0A41E4017384EB5F1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallFileRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallFileRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "2DD556E0351A376CF83EF6DE7F565BE16B7A1C1C261ADE7ED8358C05F70C80C7"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallMetadataRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallMetadataRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "1F109AEF202D95DCF3EA6C3E55AF0B191FF106914B42001F207BF264E8476550"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallPackageFileLease.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallPackageFileLease.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "8AC699D17787B71EF2D366DE38426F9E7C0FA641618913A1D872952DBC969F73"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallProvenanceManifest.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallProvenanceManifest.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "A061E9B9E221F94D7B0FDCFFA3486EB7E81301F535B6AEA103B57703A37FF7CA"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallRollbackActions.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallRollbackActions.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "87F00F7F7157B7E6F95C2CEBB0313E136F562CEBB2E50BBA42B223B6E64D17F3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallRollbackValidation.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallRollbackValidation.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "1C6A7FA97E80CF7D0C5AFC97B4B5698C6EADAA07ECB36B92F5F440EDEC116EC6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallTransactionReceipt.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.InstallTransactionReceipt.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "03085F09CC46F357ACE679B7BBF42215820D1139FD46DF2B79ACD060FC8727A5"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.LegacyInstallAudit.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.LegacyInstallAudit.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "07B0799F363FFD377D591E43F2F298930144618C18AF3126CE1E27584F94BA26"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.MetadataExecutor.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.MetadataExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "E3416DB3E4660258496B1C379B4C8B224FC73C2B9B1A91C7E2CE2DAEBB1B991C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.RecoveryJournal.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.RecoveryJournal.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "982B814A735348B08B52C84D03A944D818EF77E2B23557D6CCFDF4F7E32A8426"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.RegistryAclRollback.psm1",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\\tools\\MicBridge.RegistryAclRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "5138B1AC51669F55C3D11A2F82D63439FCC6909808D743608BFE15142586E34B"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Inspect-ApoEndpoint.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\Inspect-ApoEndpoint.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "CD5DDD7D3F96610F5FA561E231162AED3BB490DCCAD2F54E122CBC8A0B384A10"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-manifest.json",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\install-manifest.json",
+                         "ServerPath":  null,
+                         "Sha256":  "A71ECB2EEFB151B5E6C54DF402E8D5BDD11C319B27B0E37255D3DC486A35988E"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-manifest.p7s",
+                         "Classification":  "UnclassifiedFile",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\install-manifest.p7s",
+                         "ServerPath":  null,
+                         "Sha256":  "F6E75DF8F41DB298DBA92B34527E2B1C64293BC33E79F11E246C15816DAFF752"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "INSTALL-TRUST-AR.md",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\INSTALL-TRUST-AR.md",
+                         "ServerPath":  null,
+                         "Sha256":  "71BD9DB4369E85C78D79A88C81FAD9DC8AB6CB4EF24A2C7FD9468CEC638EC4E1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\install.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "7F3ED29701731F7E02D56B93EFA56B458A93521D47E34965E313A9FBD44B812A"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\install.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "59B3C7689D42FAB0C2256D3AEFF437A846830417DEE35AEF01A01ABEB1F1586D"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.ini",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\MicBridge.ini",
+                         "ServerPath":  null,
+                         "Sha256":  "2868F4CD6AD6D9994D69DB86F9E9F3CD4AE92384A628509BB00844B75DD5282A"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-Release.cer",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\MicBridgeAPO-Release.cer",
+                         "ServerPath":  null,
+                         "Sha256":  "CF4104CA62A9A1384DE546B41B82E5C336462764AEA30488815922105EF7D369"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO.dll",
+                         "Classification":  "MicBridgeBinaryCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\MicBridgeAPO.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "81AC95F9E86265A226ACA0994DF0AEFEA916B41F3E45E92A7AAA84DC31E82B3E"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeDeviceManager.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\MicBridgeDeviceManager.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "714F08BFD5A98EAD1D5C4AB8B84B60D9586EC7A238C2D54FC5D7A580CBA79AC3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeDeviceManager.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\MicBridgeDeviceManager.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "DBF180FF0DACABF5658A30CFBC218E4A98A169AC12F45CAA2CB6601BC8E55052"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "1E0F105F9F4FC9234D549F604444C4FA451C3BB2EFA4D42D4E56104C156B0B0F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "README.md",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\README.md",
+                         "ServerPath":  null,
+                         "Sha256":  "CD78A260E7A36D8E75D691C1873A353F1ED9DF8FB7872A35BC9D13C1081E1C89"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "setup-ui.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\setup-ui.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "2FBE50E0BC016209AA1BDAEF655C66DEFAD61562290BEB12E98642F773CEDA06"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Test-ApoRuntime.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\Test-ApoRuntime.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "3F05DFE35588EBAF7D2F1C655242F203AA5147FC2979EB9FBC6FBDD5C9815EA3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "00BE1EC91295C09135DE9A9995E95A34AF8B4042526D2F13527DF297EDF47C73"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Inspect-MBLegacyInstallation.ps1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\Inspect-MBLegacyInstallation.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "62F345F532AF9F488B101A23AD5A271BFADAA03BAF799F349F6DCF3AB2909BE3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.ComRegistrationRollback.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.ComRegistrationRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "9923AA2AC08DD28EB0E09665B743B193481884C5A7D7BDFAC5F8A9D35894039C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.EndpointRegistryRollback.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.EndpointRegistryRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "8DD2BBCAC1416F516857EB3BAC29E5884072A0C49DC66790889B82D046DF51CE"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.FullInstallRollbackExecutor.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.FullInstallRollbackExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "344954D67C213D9785224577F07E8D017DD6B1A172EA53DEF8C17E3752E14109"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallerFileLifecycle.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallerFileLifecycle.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "BEA0C3E1C835678D5BECBF6E2355D0E05F310BD2D6168F87150679EE42DA183C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallFileExecutor.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallFileExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "F77A635ABFEC09ED9D42318F6D5C27AE912C1EFA0FA5D1F0A41E4017384EB5F1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallFileRollback.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallFileRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "2DD556E0351A376CF83EF6DE7F565BE16B7A1C1C261ADE7ED8358C05F70C80C7"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallMetadataRollback.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallMetadataRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "1F109AEF202D95DCF3EA6C3E55AF0B191FF106914B42001F207BF264E8476550"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallPackageFileLease.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallPackageFileLease.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "8AC699D17787B71EF2D366DE38426F9E7C0FA641618913A1D872952DBC969F73"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallProvenanceManifest.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallProvenanceManifest.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "A061E9B9E221F94D7B0FDCFFA3486EB7E81301F535B6AEA103B57703A37FF7CA"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallRollbackActions.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallRollbackActions.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "87F00F7F7157B7E6F95C2CEBB0313E136F562CEBB2E50BBA42B223B6E64D17F3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallRollbackValidation.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallRollbackValidation.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "1C6A7FA97E80CF7D0C5AFC97B4B5698C6EADAA07ECB36B92F5F440EDEC116EC6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.InstallTransactionReceipt.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.InstallTransactionReceipt.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "03085F09CC46F357ACE679B7BBF42215820D1139FD46DF2B79ACD060FC8727A5"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.LegacyInstallAudit.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.LegacyInstallAudit.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "07B0799F363FFD377D591E43F2F298930144618C18AF3126CE1E27584F94BA26"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.MetadataExecutor.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.MetadataExecutor.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "E3416DB3E4660258496B1C379B4C8B224FC73C2B9B1A91C7E2CE2DAEBB1B991C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.RecoveryJournal.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.RecoveryJournal.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "982B814A735348B08B52C84D03A944D818EF77E2B23557D6CCFDF4F7E32A8426"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.RegistryAclRollback.psm1",
+                         "Classification":  "MicBridgeSupportFileCandidate",
+                         "Path":  "C:\\Program Files\\MicBridgeAPO\\packages\\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\\tools\\MicBridge.RegistryAclRollback.psm1",
+                         "ServerPath":  null,
+                         "Sha256":  "5138B1AC51669F55C3D11A2F82D63439FCC6909808D743608BFE15142586E34B"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "control.ini",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\control.ini",
+                         "ServerPath":  null,
+                         "Sha256":  "C152AA929A17503375881AAEC54F40FD9CB1C1E957D4258D8356275A33733516"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "desktop-shortcut.sha256",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\desktop-shortcut.sha256",
+                         "ServerPath":  null,
+                         "Sha256":  "8C3C4A49DC1E058E39E7286CE2160A038FE317225EFC2F2809D7CC643118709B"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-baseline-v2.json",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-baseline-v2.json",
+                         "ServerPath":  null,
+                         "Sha256":  "60E1BDC7FD1EAE6BABA904F07C03C54F5603FE8BF7943BAA778D35543BE776DA"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-composite-baseline-v2.json",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-composite-baseline-v2.json",
+                         "ServerPath":  null,
+                         "Sha256":  "A4B7451B3CF549475543796F04608B57E206B0E2C1A688C5D3D277BFEE3F1CCF"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-04ff1fcd90e44861b01eea04348275b3.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-04ff1fcd90e44861b01eea04348275b3.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "0CC2D79F93E77711C3B95F9AEFC0222A162D0CD2EE02F0B08342422148F16294"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-28ec2e1ef3d245ae964bacd77ff8f2eb.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-28ec2e1ef3d245ae964bacd77ff8f2eb.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "02A56F36CA48183FFD2A1DE1A8A7F7F4D089E5CF771BAA34216964DBD437BFF5"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-4a3afa80f010451bacbd3e03d2f02d52.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-4a3afa80f010451bacbd3e03d2f02d52.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "4F0A11F4526EFC6A00D55D35F75F5BF865E803B4D8234F9933527F67D66A57E5"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-5495aa7ad5c640ae935f1d30292bfe45.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-5495aa7ad5c640ae935f1d30292bfe45.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "0A8764D1EED08489F0B6BE8B119A40A4F37D5B2BBBEDA91D7A5412E9C1F5DE39"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-717897fe9d604674833beeadf3dce71f.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-717897fe9d604674833beeadf3dce71f.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "1116E06F0E52BC05A332309034207C996B666672C4221D242248418CD9DF7D9E"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-8a5ff3e5354049f5a355d5fced95b5f9.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-8a5ff3e5354049f5a355d5fced95b5f9.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "C986AA72ADBA4F3FC6602590E17243D59D088611DF98A0B4CF892C5CE3BFD505"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-948ef8c83e2c4561bf21ededef48eea4.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-948ef8c83e2c4561bf21ededef48eea4.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "91CCF2CC053A640C6BC4D267AE1ACB82118DC1D7A7FBEBAF763C2D09062B53B0"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-de65af9d3590406a969d910c3f8f2ac2.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-de65af9d3590406a969d910c3f8f2ac2.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "11175BAFDB379AB08012EE3522118DB9CD78909B6942BD276ACC510EEC801218"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-e4c05ad603374a849db31dc35cb02945.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-e4c05ad603374a849db31dc35cb02945.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "036E90A78D0F741AB1F85387776FC05B5419AC8EC688ABB7A47771839E5949AF"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "install-transaction-f72edc49c56d45d9b4e31527643e2f9e.receipt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\install-transaction-f72edc49c56d45d9b4e31527643e2f9e.receipt",
+                         "ServerPath":  null,
+                         "Sha256":  "5532B9CD24C42F58A33C5762789D8B3D4F74159CD91F86B1E482C8853C67D645"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Install.log",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\Install.log",
+                         "ServerPath":  null,
+                         "Sha256":  "A37C4608903EBB50C845C0FFE036B2FFAB6CD53FCC838F6D8F5FC3735A65B2E6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge-UI.log",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\MicBridge-UI.log",
+                         "ServerPath":  null,
+                         "Sha256":  "45FAA0CC02FED9A831A725684427CD7DC038D42A55DAC87CB44D0C8DB7BAC2FD"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.ini",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\MicBridge.ini",
+                         "ServerPath":  null,
+                         "Sha256":  "2868F4CD6AD6D9994D69DB86F9E9F3CD4AE92384A628509BB00844B75DD5282A"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.log",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\MicBridge.log",
+                         "ServerPath":  null,
+                         "Sha256":  "105A9B9CA9A220A6BF4382265F09AFCBEAD0A7C48C394F0B0D37CD97AD74EAA3"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "New Text Document.txt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\New Text Document.txt",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "operation.operation.lock",
+                         "Classification":  "OperationalLockMetadata",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\operation.operation.lock",
+                         "ServerPath":  null,
+                         "Sha256":  null
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "pending-file-cleanup.json",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\pending-file-cleanup.json",
+                         "ServerPath":  null,
+                         "Sha256":  "5AB7ECF5D6EA3B3A42316F552787FAFD047691E3D13612B523502F6E8291EFF4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Recovery.log",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\Recovery.log",
+                         "ServerPath":  null,
+                         "Sha256":  "2F7D6A26285198242E0A76C0339F6F995212F155BBF5462268BAC84B646D7A15"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "RuntimeTest-20261129-000208.txt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\RuntimeTest-20261129-000208.txt",
+                         "ServerPath":  null,
+                         "Sha256":  "469CB92A7827B7930949BF54ECA79E71BE6D272FAD836747D437C3218CA880DF"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "RuntimeTest-20261129-000756.txt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\RuntimeTest-20261129-000756.txt",
+                         "ServerPath":  null,
+                         "Sha256":  "838A4CEFC0FCB683B272A7CAFB08BE43E2A70E583C66130A2A91C95921F209F8"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "RuntimeTest-20261129-082137.txt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\RuntimeTest-20261129-082137.txt",
+                         "ServerPath":  null,
+                         "Sha256":  "4FE54378F9D46F34CF000F42E2B9101D9A68854F03E0EA632B024FDB968297E2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "RuntimeTest-20261129-221117.txt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\RuntimeTest-20261129-221117.txt",
+                         "ServerPath":  null,
+                         "Sha256":  "8E1C5AADC6CFA1B548A8EB225D183FADF4189FD85FC184AE92304CA2A8AA16FC"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "status.txt",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\status.txt",
+                         "ServerPath":  null,
+                         "Sha256":  "2BF1138E180278D42E8666C97684FA8BA4D337113436F9D5524F939871A293A4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Upgrade.log",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\Upgrade.log",
+                         "ServerPath":  null,
+                         "Sha256":  "2C951AB5BC08D868C6430446A3913D346E03764BAC5AED27C2EDF383AB0838A6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "audioengine-apo.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\audioengine-apo.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "198735D75E1AAB171113AA4B984791807BA187C31A88A83901AF3D5FABD75AB4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "clsid.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\clsid.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "A290E8716A7BEE034764F6F2E75BA6A37FA4856378B19515EC54302CB6AEB2E2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.lnk",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\MicBridge.lnk",
+                         "ServerPath":  null,
+                         "Sha256":  "D98FF5FF87EB12D238BDBBB559CCAF3283D647BFDFDB657B71CB135693CDAD16"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\rollback-recovery.json",
+                         "ServerPath":  null,
+                         "Sha256":  "A8AA915676C88C7BBB3085915185B07D7F87290EBB1A33160F78C7D3BE50B9BF"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\rollback-recovery.json.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.previous",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\rollback-recovery.json.previous",
+                         "ServerPath":  null,
+                         "Sha256":  "92916B2ADAAE4A307117ABC6B8C9152E002507CA848DBDF334CB5AC494E70CCC"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.write.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\rollback-recovery.json.write.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "state.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\state.json",
+                         "ServerPath":  null,
+                         "Sha256":  "F1FB45B6E5C85FE89774A36D41B3BF4ABB5044FAAFC344CBBD9F6636FD8F416F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\install-files\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\install-files\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "17956866AC20856FDCD220D8A384A0C9DED9900DFAEF846B41FE2912C37FFBDE"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\install-files\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261130-055407-084\\install-files\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "FEE1B4DCCCDD034E63860F5D0CB172AD287132FB5ED7C1D0098C8E72D732D31F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "audioengine-apo.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\audioengine-apo.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "198735D75E1AAB171113AA4B984791807BA187C31A88A83901AF3D5FABD75AB4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "clsid.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\clsid.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "A290E8716A7BEE034764F6F2E75BA6A37FA4856378B19515EC54302CB6AEB2E2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.lnk",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\MicBridge.lnk",
+                         "ServerPath":  null,
+                         "Sha256":  "D98FF5FF87EB12D238BDBBB559CCAF3283D647BFDFDB657B71CB135693CDAD16"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\rollback-recovery.json",
+                         "ServerPath":  null,
+                         "Sha256":  "637955CD5E1A9D4B1F663C04C46CB94F64EED1E05ECD54B0E81186ACFF5AEAC1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\rollback-recovery.json.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.previous",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\rollback-recovery.json.previous",
+                         "ServerPath":  null,
+                         "Sha256":  "A9D0E8DFD77277C64C0A895ADCAFE874B0A7308BF66FC66DAA844C0FA913DCDC"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.write.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\rollback-recovery.json.write.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "state.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\state.json",
+                         "ServerPath":  null,
+                         "Sha256":  "1812F1C600B1F6774DBF2C8D12F4097E7EE503500B54C1A0BC4BB700096BB681"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\install-files\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\install-files\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "17956866AC20856FDCD220D8A384A0C9DED9900DFAEF846B41FE2912C37FFBDE"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\install-files\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261129-045120-611\\install-files\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "FEE1B4DCCCDD034E63860F5D0CB172AD287132FB5ED7C1D0098C8E72D732D31F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "audioengine-apo.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\audioengine-apo.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "198735D75E1AAB171113AA4B984791807BA187C31A88A83901AF3D5FABD75AB4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "clsid.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\clsid.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "A290E8716A7BEE034764F6F2E75BA6A37FA4856378B19515EC54302CB6AEB2E2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.lnk",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\MicBridge.lnk",
+                         "ServerPath":  null,
+                         "Sha256":  "D98FF5FF87EB12D238BDBBB559CCAF3283D647BFDFDB657B71CB135693CDAD16"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\rollback-recovery.json",
+                         "ServerPath":  null,
+                         "Sha256":  "724C9E5973AEDEF2D9BB8224D0B26FAEC8266CFB34B325733B61C76F789D2E6C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\rollback-recovery.json.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.previous",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\rollback-recovery.json.previous",
+                         "ServerPath":  null,
+                         "Sha256":  "729D8AE7F8E41E99A2A0702BB1C46E695369C810995AE8B1DFC8BEC0930640B2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.write.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\rollback-recovery.json.write.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "state.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\state.json",
+                         "ServerPath":  null,
+                         "Sha256":  "BB01153D11B73416BB8923C2D7CABC2BC61E16AA5067A14C03429AE146F4EE13"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\install-files\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\install-files\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "6AB65727499C60CC91103D6EEBD365EFD2029F51588646A3166338CC75F3E939"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\install-files\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-182751-157\\install-files\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "FEE1B4DCCCDD034E63860F5D0CB172AD287132FB5ED7C1D0098C8E72D732D31F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "audioengine-apo.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\audioengine-apo.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "198735D75E1AAB171113AA4B984791807BA187C31A88A83901AF3D5FABD75AB4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "clsid.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\clsid.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "A290E8716A7BEE034764F6F2E75BA6A37FA4856378B19515EC54302CB6AEB2E2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.lnk",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\MicBridge.lnk",
+                         "ServerPath":  null,
+                         "Sha256":  "D98FF5FF87EB12D238BDBBB559CCAF3283D647BFDFDB657B71CB135693CDAD16"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "state.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\state.json",
+                         "ServerPath":  null,
+                         "Sha256":  "730FB18D9CD28297EC8E0BBCF2DCA8EB9AF3B9690844D730E65555A5393A8917"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\install-files\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\install-files\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "6AB65727499C60CC91103D6EEBD365EFD2029F51588646A3166338CC75F3E939"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\install-files\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-170011-219\\install-files\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "FEE1B4DCCCDD034E63860F5D0CB172AD287132FB5ED7C1D0098C8E72D732D31F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "audioengine-apo.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\audioengine-apo.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "198735D75E1AAB171113AA4B984791807BA187C31A88A83901AF3D5FABD75AB4"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "clsid.reg",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\clsid.reg",
+                         "ServerPath":  null,
+                         "Sha256":  "A290E8716A7BEE034764F6F2E75BA6A37FA4856378B19515EC54302CB6AEB2E2"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridge.lnk",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\MicBridge.lnk",
+                         "ServerPath":  null,
+                         "Sha256":  "D98FF5FF87EB12D238BDBBB559CCAF3283D647BFDFDB657B71CB135693CDAD16"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\rollback-recovery.json",
+                         "ServerPath":  null,
+                         "Sha256":  "DF2FD7714D2A2A3E3D74A98FC661B88B788003A91CFA321C8B8A30386B208E33"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\rollback-recovery.json.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.previous",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\rollback-recovery.json.previous",
+                         "ServerPath":  null,
+                         "Sha256":  "265F2D643C0B286DE3CE32855773E131A95392CFE12D6680BAC08A2BF64E01C7"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "rollback-recovery.json.write.lock",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\rollback-recovery.json.write.lock",
+                         "ServerPath":  null,
+                         "Sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "state.json",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\state.json",
+                         "ServerPath":  null,
+                         "Sha256":  "8CA277399D4F11A8C5996E35008633F72BF5C4939552725BB077F73FAC3E820F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\install-files\\MicBridgeUI.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "91B678AB890E3D1D920181A687D92056799DBE124A5A536C16B111B40EF41210"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeUI.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\install-files\\MicBridgeUI.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "6AB65727499C60CC91103D6EEBD365EFD2029F51588646A3166338CC75F3E939"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.bat",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\install-files\\uninstall.bat",
+                         "ServerPath":  null,
+                         "Sha256":  "BBFCE868FCD67F0223E8BCDBC8A99FC6C1BFDD05D8ACDDD59E50357B74CF0FE1"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "uninstall.ps1",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\transactions-v2-20261128-132058-908\\install-files\\uninstall.ps1",
+                         "ServerPath":  null,
+                         "Sha256":  "FEE1B4DCCCDD034E63860F5D0CB172AD287132FB5ED7C1D0098C8E72D732D31F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  ".MicBridgeAPO.publish.de8c964be8ab48f39a5a1f8137cc6657.bak",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\Quarantine\\Pre-rc11-Manifest-Repair\\.MicBridgeAPO.publish.de8c964be8ab48f39a5a1f8137cc6657.bak",
+                         "ServerPath":  null,
+                         "Sha256":  "F38AC04346FFFCBD884920AD483CBBE3BDA9ED4565FC23C9C1F883E7291CD5C6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  ".MicBridgeAPO.rollback.3de2fe72bc994c64b042bd8637d42dae.bak",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\Quarantine\\Pre-rc11-Manifest-Repair\\.MicBridgeAPO.rollback.3de2fe72bc994c64b042bd8637d42dae.bak",
+                         "ServerPath":  null,
+                         "Sha256":  "9A5232BC3D7CCCD93DAC333B11604A8149564BBDD897B32936897FC24170C98F"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  ".MicBridgeAPO.publish.f320a8df60554b2b903c7905f25dfeb1.bak",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\Quarantine\\20261128-203004\\.MicBridgeAPO.publish.f320a8df60554b2b903c7905f25dfeb1.bak",
+                         "ServerPath":  null,
+                         "Sha256":  "26602E895D400E362F2EA531AD0F7CA64C9EDFD15A740B791ED03A62B3E34E1D"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "Original-e24dabcd91e94db9afafc928af377d99.bak",
+                         "Classification":  "PreserveDataFile",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\Quarantine\\20261128-203004\\Original-e24dabcd91e94db9afafc928af377d99.bak",
+                         "ServerPath":  null,
+                         "Sha256":  "26602E895D400E362F2EA531AD0F7CA64C9EDFD15A740B791ED03A62B3E34E1D"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261128-132059-170.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261128-132059-170.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "26602E895D400E362F2EA531AD0F7CA64C9EDFD15A740B791ED03A62B3E34E1D"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261128-182751-388.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261128-182751-388.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "26602E895D400E362F2EA531AD0F7CA64C9EDFD15A740B791ED03A62B3E34E1D"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261128-205633-586.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261128-205633-586.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "26602E895D400E362F2EA531AD0F7CA64C9EDFD15A740B791ED03A62B3E34E1D"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261128-234845-047.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261128-234845-047.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "449AE9072B4FE9D9AA96A5DF481F898B6EBBA456D7DD6AC30DEE71991386D9E8"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261128-235254-948.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261128-235254-948.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "449AE9072B4FE9D9AA96A5DF481F898B6EBBA456D7DD6AC30DEE71991386D9E8"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261129-045120-770.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261129-045120-770.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "F38AC04346FFFCBD884920AD483CBBE3BDA9ED4565FC23C9C1F883E7291CD5C6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261130-055407-238.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261130-055407-238.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "F38AC04346FFFCBD884920AD483CBBE3BDA9ED4565FC23C9C1F883E7291CD5C6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261130-121425-617.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261130-121425-617.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "F38AC04346FFFCBD884920AD483CBBE3BDA9ED4565FC23C9C1F883E7291CD5C6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261201-012546-730.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261201-012546-730.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "114B55397537F01067C3F4125DC8AB42A69CD6939F462FB9368A575CDFABCDE8"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261202-032206-127.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261202-032206-127.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "41A56DC4C2E3FECB3F67CBFB061591294351181820E954C37B4CA8DC5ACF586C"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261202-151622-631.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261202-151622-631.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "9AD0C6B805DA99686D6D16251B28C824DA79E41FA16069B8F937CBFCA6CBB9FE"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-20261203-225945-490.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-20261203-225945-490.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "AF6E384727EFDE45AD15B5AE4B9B54002FF17BBE2D102499FECEA5ED9AFC5BB6"
+                     },
+                     {
+                         "Kind":  "File",
+                         "Name":  "MicBridgeAPO-rollback-3de2fe72bc994c64b042bd8637d42dae.dll",
+                         "Classification":  "MicBridgeRecoveryEvidence",
+                         "Path":  "C:\\ProgramData\\MicBridgeAPO\\dll-backups\\MicBridgeAPO-rollback-3de2fe72bc994c64b042bd8637d42dae.dll",
+                         "ServerPath":  null,
+                         "Sha256":  "9A5232BC3D7CCCD93DAC333B11604A8149564BBDD897B32936897FC24170C98F"
+                     }
+                 ],
+    "Warnings":  [
+                     "A matching product path or SHA-256 proves neither historical ownership nor that the captured values were the original Windows state."
+                 ]
+}

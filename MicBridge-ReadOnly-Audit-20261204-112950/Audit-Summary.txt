@@ -1,0 +1,224 @@
+﻿Outcome: ReviewRequired
+Findings: 208
+IsReadOnly: True
+CleanupAllowed: False
+OwnershipProven: False
+
+=== Classification counts ===
+MicBridgeBinaryCandidate: 3
+MicBridgeCandidate: 2
+MicBridgeRecoveryEvidence: 73
+MicBridgeSupportFileCandidate: 40
+OperationalLockMetadata: 1
+PreserveDataFile: 27
+UnclassifiedFile: 62
+
+=== All findings ===
+Kind=Registration | Name=COM CLSID | Classification=MicBridgeCandidate | Path=HKLM:\SOFTWARE\Classes\CLSID\{A3F6C1D2-7B84-4E19-9C55-2D8E1F0B6A47} | Detail=
+Kind=Registration | Name=AudioEngine APO | Classification=MicBridgeCandidate | Path=HKLM:\SOFTWARE\Classes\AudioEngine\AudioProcessingObjects\{A3F6C1D2-7B84-4E19-9C55-2D8E1F0B6A47} | Detail=
+Kind=File | Name=Inspect-ApoEndpoint.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\Inspect-ApoEndpoint.ps1 | Detail=
+Kind=File | Name=install-manifest.json | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\install-manifest.json | Detail=
+Kind=File | Name=install-manifest.p7s | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\install-manifest.p7s | Detail=
+Kind=File | Name=INSTALL-TRUST-AR.md | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\INSTALL-TRUST-AR.md | Detail=
+Kind=File | Name=install.bat | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\install.bat | Detail=
+Kind=File | Name=install.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\install.ps1 | Detail=
+Kind=File | Name=MicBridge.ini | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\MicBridge.ini | Detail=
+Kind=File | Name=MicBridgeAPO-Release.cer | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\MicBridgeAPO-Release.cer | Detail=
+Kind=File | Name=MicBridgeAPO.dll | Classification=MicBridgeBinaryCandidate | Path=C:\Program Files\MicBridgeAPO\MicBridgeAPO.dll | Detail=
+Kind=File | Name=MicBridgeDeviceManager.bat | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\MicBridgeDeviceManager.bat | Detail=
+Kind=File | Name=MicBridgeDeviceManager.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\MicBridgeDeviceManager.ps1 | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=README.md | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\README.md | Detail=
+Kind=File | Name=setup-ui.bat | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\setup-ui.bat | Detail=
+Kind=File | Name=Test-ApoRuntime.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\Test-ApoRuntime.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\uninstall.ps1 | Detail=
+Kind=File | Name=Inspect-MBLegacyInstallation.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\Inspect-MBLegacyInstallation.ps1 | Detail=
+Kind=File | Name=MicBridge.ComRegistrationRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.ComRegistrationRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.EndpointRegistryRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.EndpointRegistryRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.FullInstallRollbackExecutor.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.FullInstallRollbackExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallerFileLifecycle.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallerFileLifecycle.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallFileExecutor.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallFileExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallFileRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallFileRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallMetadataRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallMetadataRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallPackageFileLease.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallPackageFileLease.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallProvenanceManifest.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallProvenanceManifest.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallRollbackActions.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallRollbackActions.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallRollbackValidation.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallRollbackValidation.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallTransactionReceipt.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.InstallTransactionReceipt.psm1 | Detail=
+Kind=File | Name=MicBridge.LegacyInstallAudit.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.LegacyInstallAudit.psm1 | Detail=
+Kind=File | Name=MicBridge.MetadataExecutor.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.MetadataExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.RecoveryJournal.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.RecoveryJournal.psm1 | Detail=
+Kind=File | Name=MicBridge.RegistryAclRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\tools\MicBridge.RegistryAclRollback.psm1 | Detail=
+Kind=File | Name=Inspect-ApoEndpoint.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\Inspect-ApoEndpoint.ps1 | Detail=
+Kind=File | Name=install-manifest.json | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\install-manifest.json | Detail=
+Kind=File | Name=install-manifest.p7s | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\install-manifest.p7s | Detail=
+Kind=File | Name=INSTALL-TRUST-AR.md | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\INSTALL-TRUST-AR.md | Detail=
+Kind=File | Name=install.bat | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\install.bat | Detail=
+Kind=File | Name=install.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\install.ps1 | Detail=
+Kind=File | Name=MicBridge.ini | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\MicBridge.ini | Detail=
+Kind=File | Name=MicBridgeAPO-Release.cer | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\MicBridgeAPO-Release.cer | Detail=
+Kind=File | Name=MicBridgeAPO.dll | Classification=MicBridgeBinaryCandidate | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\MicBridgeAPO.dll | Detail=
+Kind=File | Name=MicBridgeDeviceManager.bat | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\MicBridgeDeviceManager.bat | Detail=
+Kind=File | Name=MicBridgeDeviceManager.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\MicBridgeDeviceManager.ps1 | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=README.md | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\README.md | Detail=
+Kind=File | Name=setup-ui.bat | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\setup-ui.bat | Detail=
+Kind=File | Name=Test-ApoRuntime.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\Test-ApoRuntime.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\uninstall.ps1 | Detail=
+Kind=File | Name=Inspect-MBLegacyInstallation.ps1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\Inspect-MBLegacyInstallation.ps1 | Detail=
+Kind=File | Name=MicBridge.ComRegistrationRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.ComRegistrationRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.EndpointRegistryRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.EndpointRegistryRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.FullInstallRollbackExecutor.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.FullInstallRollbackExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallerFileLifecycle.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallerFileLifecycle.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallFileExecutor.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallFileExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallFileRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallFileRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallMetadataRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallMetadataRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallPackageFileLease.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallPackageFileLease.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallProvenanceManifest.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallProvenanceManifest.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallRollbackActions.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallRollbackActions.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallRollbackValidation.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallRollbackValidation.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallTransactionReceipt.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.InstallTransactionReceipt.psm1 | Detail=
+Kind=File | Name=MicBridge.LegacyInstallAudit.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.LegacyInstallAudit.psm1 | Detail=
+Kind=File | Name=MicBridge.MetadataExecutor.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.MetadataExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.RecoveryJournal.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.RecoveryJournal.psm1 | Detail=
+Kind=File | Name=MicBridge.RegistryAclRollback.psm1 | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\cbddd815ae544dd893c65beb37bd2e7f-1a3bc290c4c44cd8833f6872955f2587\tools\MicBridge.RegistryAclRollback.psm1 | Detail=
+Kind=File | Name=Inspect-ApoEndpoint.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\Inspect-ApoEndpoint.ps1 | Detail=
+Kind=File | Name=install-manifest.json | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\install-manifest.json | Detail=
+Kind=File | Name=install-manifest.p7s | Classification=UnclassifiedFile | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\install-manifest.p7s | Detail=
+Kind=File | Name=INSTALL-TRUST-AR.md | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\INSTALL-TRUST-AR.md | Detail=
+Kind=File | Name=install.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\install.bat | Detail=
+Kind=File | Name=install.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\install.ps1 | Detail=
+Kind=File | Name=MicBridge.ini | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\MicBridge.ini | Detail=
+Kind=File | Name=MicBridgeAPO-Release.cer | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\MicBridgeAPO-Release.cer | Detail=
+Kind=File | Name=MicBridgeAPO.dll | Classification=MicBridgeBinaryCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\MicBridgeAPO.dll | Detail=
+Kind=File | Name=MicBridgeDeviceManager.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\MicBridgeDeviceManager.bat | Detail=
+Kind=File | Name=MicBridgeDeviceManager.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\MicBridgeDeviceManager.ps1 | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=README.md | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\README.md | Detail=
+Kind=File | Name=setup-ui.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\setup-ui.bat | Detail=
+Kind=File | Name=Test-ApoRuntime.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\Test-ApoRuntime.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\uninstall.ps1 | Detail=
+Kind=File | Name=Inspect-MBLegacyInstallation.ps1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\Inspect-MBLegacyInstallation.ps1 | Detail=
+Kind=File | Name=MicBridge.ComRegistrationRollback.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.ComRegistrationRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.EndpointRegistryRollback.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.EndpointRegistryRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.FullInstallRollbackExecutor.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.FullInstallRollbackExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallerFileLifecycle.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallerFileLifecycle.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallFileExecutor.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallFileExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallFileRollback.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallFileRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallMetadataRollback.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallMetadataRollback.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallPackageFileLease.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallPackageFileLease.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallProvenanceManifest.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallProvenanceManifest.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallRollbackActions.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallRollbackActions.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallRollbackValidation.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallRollbackValidation.psm1 | Detail=
+Kind=File | Name=MicBridge.InstallTransactionReceipt.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.InstallTransactionReceipt.psm1 | Detail=
+Kind=File | Name=MicBridge.LegacyInstallAudit.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.LegacyInstallAudit.psm1 | Detail=
+Kind=File | Name=MicBridge.MetadataExecutor.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.MetadataExecutor.psm1 | Detail=
+Kind=File | Name=MicBridge.RecoveryJournal.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.RecoveryJournal.psm1 | Detail=
+Kind=File | Name=MicBridge.RegistryAclRollback.psm1 | Classification=MicBridgeSupportFileCandidate | Path=C:\Program Files\MicBridgeAPO\packages\4b464849abcb45fd8172097cab380e44-75eb9f291efd45399afddf69a5c52ed9\tools\MicBridge.RegistryAclRollback.psm1 | Detail=
+Kind=File | Name=control.ini | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\control.ini | Detail=
+Kind=File | Name=desktop-shortcut.sha256 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\desktop-shortcut.sha256 | Detail=
+Kind=File | Name=install-baseline-v2.json | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-baseline-v2.json | Detail=
+Kind=File | Name=install-composite-baseline-v2.json | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-composite-baseline-v2.json | Detail=
+Kind=File | Name=install-transaction-04ff1fcd90e44861b01eea04348275b3.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-04ff1fcd90e44861b01eea04348275b3.receipt | Detail=
+Kind=File | Name=install-transaction-28ec2e1ef3d245ae964bacd77ff8f2eb.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-28ec2e1ef3d245ae964bacd77ff8f2eb.receipt | Detail=
+Kind=File | Name=install-transaction-4a3afa80f010451bacbd3e03d2f02d52.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-4a3afa80f010451bacbd3e03d2f02d52.receipt | Detail=
+Kind=File | Name=install-transaction-5495aa7ad5c640ae935f1d30292bfe45.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-5495aa7ad5c640ae935f1d30292bfe45.receipt | Detail=
+Kind=File | Name=install-transaction-717897fe9d604674833beeadf3dce71f.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-717897fe9d604674833beeadf3dce71f.receipt | Detail=
+Kind=File | Name=install-transaction-8a5ff3e5354049f5a355d5fced95b5f9.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-8a5ff3e5354049f5a355d5fced95b5f9.receipt | Detail=
+Kind=File | Name=install-transaction-948ef8c83e2c4561bf21ededef48eea4.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-948ef8c83e2c4561bf21ededef48eea4.receipt | Detail=
+Kind=File | Name=install-transaction-de65af9d3590406a969d910c3f8f2ac2.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-de65af9d3590406a969d910c3f8f2ac2.receipt | Detail=
+Kind=File | Name=install-transaction-e4c05ad603374a849db31dc35cb02945.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-e4c05ad603374a849db31dc35cb02945.receipt | Detail=
+Kind=File | Name=install-transaction-f72edc49c56d45d9b4e31527643e2f9e.receipt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\install-transaction-f72edc49c56d45d9b4e31527643e2f9e.receipt | Detail=
+Kind=File | Name=Install.log | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\Install.log | Detail=
+Kind=File | Name=MicBridge-UI.log | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\MicBridge-UI.log | Detail=
+Kind=File | Name=MicBridge.ini | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\MicBridge.ini | Detail=
+Kind=File | Name=MicBridge.log | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\MicBridge.log | Detail=
+Kind=File | Name=New Text Document.txt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\New Text Document.txt | Detail=
+Kind=File | Name=operation.operation.lock | Classification=OperationalLockMetadata | Path=C:\ProgramData\MicBridgeAPO\operation.operation.lock | Detail=
+Kind=File | Name=pending-file-cleanup.json | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\pending-file-cleanup.json | Detail=
+Kind=File | Name=Recovery.log | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\Recovery.log | Detail=
+Kind=File | Name=RuntimeTest-20261129-000208.txt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\RuntimeTest-20261129-000208.txt | Detail=
+Kind=File | Name=RuntimeTest-20261129-000756.txt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\RuntimeTest-20261129-000756.txt | Detail=
+Kind=File | Name=RuntimeTest-20261129-082137.txt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\RuntimeTest-20261129-082137.txt | Detail=
+Kind=File | Name=RuntimeTest-20261129-221117.txt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\RuntimeTest-20261129-221117.txt | Detail=
+Kind=File | Name=status.txt | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\status.txt | Detail=
+Kind=File | Name=Upgrade.log | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\Upgrade.log | Detail=
+Kind=File | Name=audioengine-apo.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\audioengine-apo.reg | Detail=
+Kind=File | Name=clsid.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\clsid.reg | Detail=
+Kind=File | Name=MicBridge.lnk | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\MicBridge.lnk | Detail=
+Kind=File | Name=rollback-recovery.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\rollback-recovery.json | Detail=
+Kind=File | Name=rollback-recovery.json.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\rollback-recovery.json.lock | Detail=
+Kind=File | Name=rollback-recovery.json.previous | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\rollback-recovery.json.previous | Detail=
+Kind=File | Name=rollback-recovery.json.write.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\rollback-recovery.json.write.lock | Detail=
+Kind=File | Name=state.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\state.json | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\install-files\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\install-files\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\install-files\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261130-055407-084\install-files\uninstall.ps1 | Detail=
+Kind=File | Name=audioengine-apo.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\audioengine-apo.reg | Detail=
+Kind=File | Name=clsid.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\clsid.reg | Detail=
+Kind=File | Name=MicBridge.lnk | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\MicBridge.lnk | Detail=
+Kind=File | Name=rollback-recovery.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\rollback-recovery.json | Detail=
+Kind=File | Name=rollback-recovery.json.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\rollback-recovery.json.lock | Detail=
+Kind=File | Name=rollback-recovery.json.previous | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\rollback-recovery.json.previous | Detail=
+Kind=File | Name=rollback-recovery.json.write.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\rollback-recovery.json.write.lock | Detail=
+Kind=File | Name=state.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\state.json | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\install-files\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\install-files\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\install-files\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261129-045120-611\install-files\uninstall.ps1 | Detail=
+Kind=File | Name=audioengine-apo.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\audioengine-apo.reg | Detail=
+Kind=File | Name=clsid.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\clsid.reg | Detail=
+Kind=File | Name=MicBridge.lnk | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\MicBridge.lnk | Detail=
+Kind=File | Name=rollback-recovery.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\rollback-recovery.json | Detail=
+Kind=File | Name=rollback-recovery.json.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\rollback-recovery.json.lock | Detail=
+Kind=File | Name=rollback-recovery.json.previous | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\rollback-recovery.json.previous | Detail=
+Kind=File | Name=rollback-recovery.json.write.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\rollback-recovery.json.write.lock | Detail=
+Kind=File | Name=state.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\state.json | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\install-files\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\install-files\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\install-files\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-182751-157\install-files\uninstall.ps1 | Detail=
+Kind=File | Name=audioengine-apo.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\audioengine-apo.reg | Detail=
+Kind=File | Name=clsid.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\clsid.reg | Detail=
+Kind=File | Name=MicBridge.lnk | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\MicBridge.lnk | Detail=
+Kind=File | Name=state.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\state.json | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\install-files\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\install-files\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\install-files\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-170011-219\install-files\uninstall.ps1 | Detail=
+Kind=File | Name=audioengine-apo.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\audioengine-apo.reg | Detail=
+Kind=File | Name=clsid.reg | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\clsid.reg | Detail=
+Kind=File | Name=MicBridge.lnk | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\MicBridge.lnk | Detail=
+Kind=File | Name=rollback-recovery.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\rollback-recovery.json | Detail=
+Kind=File | Name=rollback-recovery.json.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\rollback-recovery.json.lock | Detail=
+Kind=File | Name=rollback-recovery.json.previous | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\rollback-recovery.json.previous | Detail=
+Kind=File | Name=rollback-recovery.json.write.lock | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\rollback-recovery.json.write.lock | Detail=
+Kind=File | Name=state.json | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\state.json | Detail=
+Kind=File | Name=MicBridgeUI.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\install-files\MicBridgeUI.bat | Detail=
+Kind=File | Name=MicBridgeUI.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\install-files\MicBridgeUI.ps1 | Detail=
+Kind=File | Name=uninstall.bat | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\install-files\uninstall.bat | Detail=
+Kind=File | Name=uninstall.ps1 | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\transactions-v2-20261128-132058-908\install-files\uninstall.ps1 | Detail=
+Kind=File | Name=.MicBridgeAPO.publish.de8c964be8ab48f39a5a1f8137cc6657.bak | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\Quarantine\Pre-rc11-Manifest-Repair\.MicBridgeAPO.publish.de8c964be8ab48f39a5a1f8137cc6657.bak | Detail=
+Kind=File | Name=.MicBridgeAPO.rollback.3de2fe72bc994c64b042bd8637d42dae.bak | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\Quarantine\Pre-rc11-Manifest-Repair\.MicBridgeAPO.rollback.3de2fe72bc994c64b042bd8637d42dae.bak | Detail=
+Kind=File | Name=.MicBridgeAPO.publish.f320a8df60554b2b903c7905f25dfeb1.bak | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\Quarantine\20261128-203004\.MicBridgeAPO.publish.f320a8df60554b2b903c7905f25dfeb1.bak | Detail=
+Kind=File | Name=Original-e24dabcd91e94db9afafc928af377d99.bak | Classification=PreserveDataFile | Path=C:\ProgramData\MicBridgeAPO\Quarantine\20261128-203004\Original-e24dabcd91e94db9afafc928af377d99.bak | Detail=
+Kind=File | Name=MicBridgeAPO-20261128-132059-170.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261128-132059-170.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261128-182751-388.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261128-182751-388.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261128-205633-586.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261128-205633-586.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261128-234845-047.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261128-234845-047.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261128-235254-948.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261128-235254-948.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261129-045120-770.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261129-045120-770.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261130-055407-238.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261130-055407-238.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261130-121425-617.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261130-121425-617.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261201-012546-730.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261201-012546-730.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261202-032206-127.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261202-032206-127.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261202-151622-631.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261202-151622-631.dll | Detail=
+Kind=File | Name=MicBridgeAPO-20261203-225945-490.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-20261203-225945-490.dll | Detail=
+Kind=File | Name=MicBridgeAPO-rollback-3de2fe72bc994c64b042bd8637d42dae.dll | Classification=MicBridgeRecoveryEvidence | Path=C:\ProgramData\MicBridgeAPO\dll-backups\MicBridgeAPO-rollback-3de2fe72bc994c64b042bd8637d42dae.dll | Detail=
